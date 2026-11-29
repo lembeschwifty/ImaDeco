@@ -1,4 +1,3 @@
-
 # ImaDeco
 
 **Quick start:** from the project root, run
@@ -136,8 +135,8 @@ demo.gif (GIF) -> demo.png (3x2, RGB, 77 bytes)
 | PNG | Color types 0/2/3/4/6, depths 1/2/4/8 (16-bit reduced to 8) | Adam7 interlacing not supported yet |
 | BMP | 1/4/8/24/32 bpp, top-down or bottom-up | Compressed BMPs (RLE etc.) not supported yet |
 | GIF | LZW, first frame, interlace, transparency | Later frames are counted, not decoded |
-| JPEG salvage | not yet | The compressed stream has no row-aligned recovery point; planned for a later release |
-| GIF salvage | non-interlaced frames only | Interlaced-frame salvage is planned for a later release |
+| JPEG salvage | Not yet | The compressed stream has no row-aligned recovery point; planned for a later release |
+| GIF salvage | Non-interlaced frames only | Interlaced-frame salvage is planned for a later release |
 
 Output is always PNG: 8-bit grayscale, RGB or RGBA.
 
@@ -232,7 +231,7 @@ MIT. See `LICENSE` in this repository.
 
 ---
 
-*Documentation owner: Robot 1-X, League of Robots. Last verified against
+*Documentation owner: the project maintainer. Last verified against
 v0.2.0 (60/60 tests passing; every command example in this README executed
 against the real CLI on 2026-11-27). Feedback: open an issue in this
 repository.*
