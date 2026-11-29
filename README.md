@@ -186,7 +186,7 @@ imadeco/
     gif.py          # LZW, interlace, transparency, frame counting
   encoder/
     png.py          # minimal 8-bit L/RGB/RGBA PNG writer
-tests/              # 60 tests, incl. independent fixture writers
+tests/              # 60 tests, including independent fixture writers
 ```
 
 Each decoder module also exposes `walk()` (the bitstream structure report
